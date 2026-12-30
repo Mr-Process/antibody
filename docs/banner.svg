@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="antibody">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1622"/>
+      <stop offset="1" stop-color="#12283d"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <g fill="none" stroke="#60a5fa" stroke-width="3" opacity="0.28"><path d="M760 220 C820 150 900 150 960 90 C1010 42 1070 40 1200 30"/><path d="M960 90 C1010 120 1060 128 1120 120"/><path d="M860 160 C840 120 850 70 900 30"/><path d="M1050 200 C1090 170 1130 160 1200 150"/></g>
+    <g transform="translate(48,54)">
+      <g transform="scale(1.0)">
+
+
+  <rect width="112" height="112" rx="26" fill="#0d1b2a"/>
+  <g stroke="#60a5fa" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 20 C34 20 20 36 20 56 C20 78 36 94 56 94 C72 94 84 84 90 70"/>
+    <path d="M56 34 C42 34 34 44 34 56 C34 70 42 80 56 80 C68 80 78 72 80 60"/>
+    <path d="M56 60 L80 60 M56 60 L70 76"/>
+  </g>
+  <circle cx="56" cy="56" r="7" fill="#bfdbfe"/>
+  <circle cx="90" cy="70" r="5" fill="#bfdbfe"/>
+
+
+
+      </g>
+    </g>
+    <text x="196" y="112" fill="#ffffff" font-size="66" font-weight="700" font-family="Menlo, Monaco, Consolas, monospace">antibody</text>
+    <text x="200" y="158" fill="#bfdbfe" font-size="25" font-family="Menlo, Monaco, Consolas, monospace">One property, 128 random tapes.</text>
+    <text x="1152" y="196" text-anchor="end" fill="#bfdbfe" font-size="16" font-family="Menlo, Monaco, Consolas, monospace" opacity="0.85">Blood 0.0.26 · v0.1.0 · MIT</text>
+  </g>
+</svg>

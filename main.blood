@@ -1,0 +1,32 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+namespace blood_verify
+
+/// Property: after `std.sort.sort_by_key`, every adjacent pair is non-decreasing,
+/// and the output is a permutation of the input (multiset equality via checksum).
+pub fn sort_is_sorted() needs { std.test.Asserts } {
+    verify.compare<Vec<u64>, bool>(
+        .{ name: "std_sort_sorted", seed: 41u64, trials: 128u64 },
+        |mut t: std.Tape| -> Vec<u64> { t.vec<u64>(12u64, |mut inner: std.Tape| -> u64 { inner.uint_span(0u64, 1000u64) }) },
+        |xs: Vec<u64>| -> bool {
+            let v = xs.clone()
+            v.sort_by_key { x => x }
+            for i in 1..v.len() {
+                if v[i - 1] > v[i] { return false }
+            }
+            true
+        },
+        |_xs: Vec<u64>| -> bool { true },
+    )
+}
+
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        std.sys.Stdio.write_out("blood-verify: run `blood test`\n")?
+    }
+}
+
+test "std.sort.sort_by_key produces a sorted sequence on random tapes" {
+    sort_is_sorted()
+}

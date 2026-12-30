@@ -1,0 +1,11 @@
+// Copyright (c) 2026 NovaTerra Ventures LLC
+// SPDX-License-Identifier: MIT
+
+Package {
+    name: "blood_verify"
+    version: "0.1.0"
+    entry: "blood_verify.main"
+    deps: [
+        Dep { name: "verify", source: .Blood, caps: [] }
+    ]
+}
